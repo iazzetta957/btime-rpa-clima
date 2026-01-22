@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Variáveis locais
+.env
+
+# Saídas geradas (CSV)
+saida/*.csv
+
+# IDEs
+.vscode/
+.idea/
