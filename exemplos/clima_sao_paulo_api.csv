@@ -1,0 +1,2 @@
+coletado_em,cidade,pais,latitude,longitude,temperatura_c,umidade_relativa_pct,vento_kmh,descricao_clima,fonte
+2026-01-16T11:15:00-03:00,Sao Paulo,BR,-23.5475,-46.63611,27.7,,10.4,Parcialmente nublado,API

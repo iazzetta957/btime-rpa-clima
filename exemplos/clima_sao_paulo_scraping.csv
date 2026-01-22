@@ -1,0 +1,2 @@
+coletado_em,cidade,pais,latitude,longitude,temperatura_c,umidade_relativa_pct,vento_kmh,descricao_clima,fonte
+2026-01-16T11:22:42.244731-03:00,Sao Paulo,BR,,,21.0,84.0,14.0,Céu limpo,SCRAPING

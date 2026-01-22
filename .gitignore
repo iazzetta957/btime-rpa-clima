@@ -15,3 +15,8 @@ saida/*.csv
 # IDEs
 .vscode/
 .idea/
+
+# Python cache (garantido em qualquer nível)
+**/__pycache__/
+**/*.pyc
+
